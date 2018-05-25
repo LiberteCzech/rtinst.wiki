@@ -2,7 +2,6 @@ Welcome to the rtinst **Changelog**!
 
 ## 25.5.2018
 Remove $phpver-mcrypt dependence
-
 disable screenshot
 
 disable ipad
