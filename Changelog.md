@@ -1,7 +1,9 @@
 Welcome to the rtinst **Changelog**!
 
 ## 25.5.2018
-Remove $phpver-mcrypt dependence1  disable screenshot1, ipad, unpack
+Remove $phpver-mcrypt dependence1
+
+disable screenshot1, ipad, unpack
 
 add DHT
 
