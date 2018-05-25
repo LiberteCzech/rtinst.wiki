@@ -1,16 +1,14 @@
 Welcome to the rtinst **Changelog**!
 
 ## 25.5.2018
-Remove $phpver-mcrypt dependence
+**Remove** $phpver-mcrypt dependence
 
-disable screenshot1, ipad, unpack
+**disable** screenshot1, ipad, unpack
 
-add DHT
+**enable** DHT; RAM memory max allocation
 
-enable DHT; RAM memory max allocation
+**increase** number of file upload and PHP_GZIP_LEVEL
 
-increase number of file upload and PHP_GZIP_LEVEL
-
-decrease number of max peer/seed; downloads and uploads slots; RAM memory max allocation
+**decrease** number of max peer/seed; downloads and uploads slots; RAM memory max allocation
 
 modify run script
