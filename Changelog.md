@@ -4,7 +4,7 @@ Welcome to the rtinst **Changelog**!
 **add** low_diskspace
 
 ## 25.5.2018
-**Remove** $phpver-mcrypt dependence
+- **Remove** $phpver-mcrypt dependence
 
 **disable** screenshot1; ipad; unpack
 
