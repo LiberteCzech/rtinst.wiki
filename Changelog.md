@@ -1,5 +1,8 @@
 Welcome to the rtinst **Changelog**!
 
+## 26.5.2018
+**add** low_diskspace
+
 ## 25.5.2018
 **Remove** $phpver-mcrypt dependence
 
