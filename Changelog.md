@@ -3,6 +3,7 @@ Welcome to the rtinst **Changelog**!
 - ## 28.5.2018
 
 Only minimal main plugins now
+
 http2 support
 
 remove unused services (Deluge etc.)
