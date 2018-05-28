@@ -2,6 +2,10 @@ Welcome to the rtinst **Changelog**!
 
 - ## 28.5.2018
 
+Only minimal main plugins now
+
+- ## **26.5.2018**
+
 **add** low_diskspace
 
 **force disable** a lot of plugins
