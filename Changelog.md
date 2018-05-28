@@ -4,7 +4,7 @@ Welcome to the rtinst **Changelog**!
 
 Only minimal main plugins now
 
-http2 support
+http2 support (tested only on Ubuntu 18.04 with PPA)
 
 remove unused services (Deluge etc.)
 
