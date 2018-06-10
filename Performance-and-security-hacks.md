@@ -37,3 +37,5 @@ to tmpfs and you can also to next partitions in **/etc/fstab** for more performa
 If you have rtorrent/libtorrent 0.9.6/0.13.6, you can upgrade it to 0.9.7/0.13.7 with
 
 `sudo rtupdate`
+
+I recommend that you then have to rebuild the script with the new rtorrent 0.9.7 option without compiling it but with compiling new rutorrent.
