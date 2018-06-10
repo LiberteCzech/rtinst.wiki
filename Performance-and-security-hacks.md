@@ -1,6 +1,6 @@
 ## Performance and security hacks
 
-- Ubuntu (Debian maybye)
+- Ubuntu (Debian maybe)
 - Nginx - more security and performance
 - PHP - more security and performance
 - tmpfs to RAM
