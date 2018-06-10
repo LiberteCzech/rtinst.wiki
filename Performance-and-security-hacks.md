@@ -30,4 +30,4 @@ add this flags
 
 _noatime_
 
-to tmpfs and also next partition in **sudo nano /etc/fstab** for more performance
+to tmpfs and you can also to next partitions in **sudo nano /etc/fstab** for more performance
