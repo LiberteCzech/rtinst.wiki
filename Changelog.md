@@ -1,5 +1,8 @@
 Welcome to the rtinst **Changelog**!
 
+- ## 9.6.2018
+Rtupdate command for update rtorrent and libtorrent-rakshasa to 0.9.7/0.13.7
+
 - ## 28.5.2018
 
 Only minimal main plugins now
