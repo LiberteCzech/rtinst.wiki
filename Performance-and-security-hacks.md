@@ -5,6 +5,7 @@
 - PHP - more security and performance
 - tmpfs to RAM
 - Ubuntu PPA
+- Upgrade rtorrent/libtorrent with **rtupdate**
 
 ### - **Ubuntu PPA**
 - You can use latest stable version of nginx server by Ubuntu PPA
@@ -31,3 +32,8 @@ add this flags
 _noatime_
 
 to tmpfs and you can also to next partitions in **/etc/fstab** for more performance
+
+### - **Upgrade rtorrent/libtorrent with "rtupdate"**
+If you have rtorrent/libtorrent 0.9.6/0.13.6, you can upgrade it to 0.9.7/0.13.7 with
+
+`sudo rtupdate`
