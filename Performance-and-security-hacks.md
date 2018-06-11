@@ -81,7 +81,7 @@ It should look like this
 
 `ssl_dhparam /etc/nginx/ssl/dhparam.pem;`
 
-after all **nginx** change reboot server, if **rutorrent** not work, reinstal rtinst. This change will be work.
+!!! After all **nginx** change reboot server, if **rutorrent** not work, reinstal rtinst. This change will be work. !!!
 
 ### - **Permanent tmpfs to RAM**
 `sudo nano /etc/fstab`
