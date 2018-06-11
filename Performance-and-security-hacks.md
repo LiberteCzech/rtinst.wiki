@@ -47,8 +47,7 @@ add this after this "_worker_connections 768_"
 
 Here as this:
 
-`events {
-
+ events {
         worker_connections 768;
         # optmized to serve many clients with each thread, essential for linux -- for testing environment
         use epoll;
