@@ -95,6 +95,7 @@ _tmpfs /tmp tmpfs defaults,noatime,nosuid,nodev,noexec,mode=1777,size=1024M 0 0_
 This is for more security **nosuid,nodev,noexec**
 
 **For more performance disk IOPS**
+
 add this flags
 
 _noatime_
