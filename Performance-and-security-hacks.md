@@ -43,14 +43,14 @@ add this after this "_worker_connections 768_"
 
 `# optmized to serve many clients with each thread, essential for linux -- for testing environment`
 
-    `use epoll;`
+    use epoll;
 
 Here as this:
 
- events {
-        worker_connections 768;
-        # optmized to serve many clients with each thread, essential for linux -- for testing environment
-        use epoll;
+ `events {`
+        `worker_connections 768;`
+        `# optmized to serve many clients with each thread, essential for linux -- for testing environment`
+        `use epoll;`
 
 **GZIP compressions**
 
