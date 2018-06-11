@@ -40,21 +40,32 @@ from this line, you can remove old **TLSv1.0 TLSv1.1**
 **GZIP compressions**
 
 uncomment these
+
          `gzip_vary on;`
+
          `gzip_proxied any;`
+
          `gzip_comp_level 1;`
+
          `gzip_buffers 16 8k;`
+
          `gzip_http_version 1.1;`
+
          `gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;`
 
 You can modify this from 1 to 9, larger number is better compression, but more CPU usage
+
 `gzip_comp_level`
 
 
 ### - **DHE (Ephemeral Diffie-Hellman) key**
+
 By default, Nginx uses a 1028-bit DHE (Ephemeral Diffie-Hellman) key, which is relatively easy to decrypt. A key with a 2048-bit length is secure enough and recommended by the Mozilla Foundation. It is also possible 4096-bit.
+
 You can change by this command
+
 `sudo openssl dhparam -out /etc/nginx/ssl/dhparam.pem 2048`
+
 This is going to take about 5 minutes to finish.
 
 Once it is complete, open the default Nginx configuration file again:
@@ -65,7 +76,9 @@ On a new line inside **server** block, define the location of your custom DHE ke
 `ssl_dhparam  /etc/nginx/ssl/dhparam.pem;`
 
 It should look like this
+
 `ssl_certificate_key /etc/nginx/ssl/example.com.key;`
+
 `ssl_dhparam /etc/nginx/ssl/dhparam.pem;`
 
 after all **nginx** change reboot server, if **rutorrent** not work, reinstal rtinst. This change will be work.
@@ -89,6 +102,7 @@ _noatime_
 to tmpfs and you can also to next partitions in **/etc/fstab** for more performance
 
 ### - **Upgrade rtorrent/libtorrent with "rtupdate"**
+
 If you have rtorrent/libtorrent 0.9.6/0.13.6, you can upgrade it to 0.9.7/0.13.7 with
 
 `sudo rtupdate`
