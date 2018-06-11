@@ -42,13 +42,17 @@ from this line, you can remove old **TLSv1.0 TLSv1.1**
 add this after this "_worker_connections 768_"
 
 `# optmized to serve many clients with each thread, essential for linux -- for testing environment`
+
     `use epoll;`
 
 Here as this:
 
 `events {`
+
         `worker_connections 768;`
+
        `# optmized to serve many clients with each thread, essential for linux -- for testing environment`
+
        `use epoll;`
 
 **GZIP compressions**
