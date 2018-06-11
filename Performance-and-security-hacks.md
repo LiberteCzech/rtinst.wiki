@@ -59,8 +59,7 @@ Here as this:
 
 uncomment these
 
-        gzip_vary on;
-
+         gzip_vary on;
          gzip_proxied any;
 
          gzip_comp_level 1;
