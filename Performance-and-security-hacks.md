@@ -14,6 +14,52 @@ https://launchpad.net/~nginx/+archive/ubuntu/stable
 - You can use latest stable version of PHP by Ubuntu PPA
 https://launchpad.net/~ondrej/+archive/ubuntu/php
 
+### - **Nginx server**
+
+**multi_accept on;**
+You can ucomment this line for more performance.
+
+**ssl_ciphers**
+`sudo nano /etc/nginx/nginx.conf`
+Add this line `ssl_ciphers EECDH+CHACHA20:EECDH+AES128:RSA+AES128:EECDH+AES256:RSA+AES256:EECDH+3DES:RSA+3DES:!MD5;`
+after `ssl_prefer_server_ciphers on`
+you can remove ciphers which are less secure as MD5 or AES128
+
+**SSL Settings**
+`ssl_protocols TLSv1.0 TLSv1.1 TLSv1.2; # Dropping SSLv3, ref: POODLE`
+from this line, you can remove old **TLSv1.0 TLSv1.1**
+
+**GZIP compressions**
+uncomment these
+         `gzip_vary on;`
+         `gzip_proxied any;`
+         `gzip_comp_level 1;`
+         `gzip_buffers 16 8k;`
+         `gzip_http_version 1.1;`
+         `gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;`
+
+You can modify this from 1 to 9, larger number is better compression, but more CPU usage
+`gzip_comp_level`
+
+
+### - **DHE (Ephemeral Diffie-Hellman) key**
+By default, Nginx uses a 1028-bit DHE (Ephemeral Diffie-Hellman) key, which is relatively easy to decrypt. A key with a 2048-bit length is secure enough and recommended by the Mozilla Foundation. It is also possible 4096-bit.
+You can change by this command
+`sudo openssl dhparam -out /etc/nginx/ssl/dhparam.pem 2048`
+This is going to take about 5 minutes to finish.
+
+Once it is complete, open the default Nginx configuration file again:
+
+`sudo nano /etc/nginx/sites-available/default`
+On a new line inside **server** block, define the location of your custom DHE key:
+
+`ssl_dhparam  /etc/nginx/ssl/dhparam.pem;`
+
+It should look like this
+`ssl_certificate_key /etc/nginx/ssl/example.com.key;`
+`ssl_dhparam /etc/nginx/ssl/dhparam.pem;`
+
+after all **nginx** change reboot server, if **rutorrent** not work, reinstal rtinst. This change will be work.
 
 ### - **Permanent tmpfs to RAM**
 `sudo nano /etc/fstab`
