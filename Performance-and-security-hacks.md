@@ -29,7 +29,7 @@ Add this line
 
 after `ssl_prefer_server_ciphers on`
 
-you can remove ciphers which are less secure as MD5 or AES128
+you can remove ciphers which are less secure as MD5 or AES128 or slow 3DES
 
 **SSL Settings**
 
