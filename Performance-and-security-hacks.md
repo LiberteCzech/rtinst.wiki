@@ -20,16 +20,25 @@ https://launchpad.net/~ondrej/+archive/ubuntu/php
 You can ucomment this line for more performance.
 
 **ssl_ciphers**
+
 `sudo nano /etc/nginx/nginx.conf`
-Add this line `ssl_ciphers EECDH+CHACHA20:EECDH+AES128:RSA+AES128:EECDH+AES256:RSA+AES256:EECDH+3DES:RSA+3DES:!MD5;`
+
+Add this line
+
+`ssl_ciphers EECDH+CHACHA20:EECDH+AES128:RSA+AES128:EECDH+AES256:RSA+AES256:EECDH+3DES:RSA+3DES:!MD5;`
+
 after `ssl_prefer_server_ciphers on`
+
 you can remove ciphers which are less secure as MD5 or AES128
 
 **SSL Settings**
+
 `ssl_protocols TLSv1.0 TLSv1.1 TLSv1.2; # Dropping SSLv3, ref: POODLE`
+
 from this line, you can remove old **TLSv1.0 TLSv1.1**
 
 **GZIP compressions**
+
 uncomment these
          `gzip_vary on;`
          `gzip_proxied any;`
