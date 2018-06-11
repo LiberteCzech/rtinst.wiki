@@ -59,17 +59,17 @@ Here as this:
 
 uncomment these
 
-         `gzip_vary on;`
+        `gzip_vary on;
 
-         `gzip_proxied any;`
+         gzip_proxied any;
 
-         `gzip_comp_level 1;`
+         gzip_comp_level 1;
 
-         `gzip_buffers 16 8k;`
+         gzip_buffers 16 8k;
 
-         `gzip_http_version 1.1;`
+         gzip_http_version 1.1;
 
-         `gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;`
+         gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;`
 
 You can modify this from 1 to 9, larger number is better compression, but more CPU usage
 
