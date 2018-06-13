@@ -15,7 +15,7 @@ https://launchpad.net/~nginx/+archive/ubuntu/stable
 - You can use latest stable version of PHP by Ubuntu PPA
 https://launchpad.net/~ondrej/+archive/ubuntu/php
 
-- You can use latest stable version od GCC
+- You can use latest stable version od GCC by Ubuntu PPA
 https://launchpad.net/~ubuntu-toolchain-r/+archive/ubuntu/ppa
 
 ### - **Nginx server**
