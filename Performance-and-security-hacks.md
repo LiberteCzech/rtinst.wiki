@@ -6,6 +6,7 @@
 - tmpfs to RAM
 - Ubuntu PPA
 - Upgrade rtorrent/libtorrent with **rtupdate**
+- GCC PPA
 
 ### - **Ubuntu PPA**
 - You can use latest stable version of nginx server by Ubuntu PPA
@@ -13,6 +14,9 @@ https://launchpad.net/~nginx/+archive/ubuntu/stable
 
 - You can use latest stable version of PHP by Ubuntu PPA
 https://launchpad.net/~ondrej/+archive/ubuntu/php
+
+- You can use latest stable version od GCC
+https://launchpad.net/~ubuntu-toolchain-r/+archive/ubuntu/ppa
 
 ### - **Nginx server**
 
