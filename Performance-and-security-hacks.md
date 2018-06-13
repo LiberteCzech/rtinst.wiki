@@ -10,7 +10,7 @@
 
 ### - **Ubuntu PPA**
 - You can use latest stable version of nginx server by Ubuntu PPA
-https://launchpad.net/~nginx/+archive/ubuntu/stable
+https://launchpad.net/~ondrej/+archive/ubuntu/nginx
 
 - You can use latest stable version of PHP by Ubuntu PPA
 https://launchpad.net/~ondrej/+archive/ubuntu/php
